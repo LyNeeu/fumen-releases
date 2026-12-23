@@ -1,12 +1,6 @@
-# Fumen — 公式インストーラー配布ページ
+# Fumen — インストーラー
 
 ドラム・ベースのローカル自動採譜＆譜面エディタ **Fumen** の配布用リポジトリです（インストーラー配布・アプリ内自動更新専用）。
-
-## ダウンロード（Windows 10 / 11 x64）
-
-最新版のインストーラー（`.msi`）は **Releases** ページからダウンロードしてください：
-
-👉 **[最新版をダウンロード (Latest Release)](https://github.com/LyNeeu/fumen-releases/releases/latest)**
 
 ## インストール & 初回セットアップ
 
